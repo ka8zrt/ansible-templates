@@ -1,0 +1,10 @@
+#!/bin/bash
+
+cd ~/git.ansible/roles
+
+ansible-galaxy role init -e"year=$(date +%Y)" -e"date=\"$(date +'%Y %B %d')\"" -e"@${HOME}/.ansible-role-vars" $@
+
+cd $@
+git init
+git add -A
+git commit -m 'Initial templated role'
