@@ -1,4 +1,4 @@
-Role Name
+{{ role_name }}
 =========
 
 A brief description of the role goes here.
@@ -25,14 +25,14 @@ Including an example of how to use your role (for instance, with variables passe
 
     - hosts: servers
       roles:
-         - { role: username.rolename, x: 42 }
+         - { role: {{ author_id }}.{{ role_name }}, x: 42 }
 
 License
 -------
 
-BSD
+{{ license }}
 
 Author Information
 ------------------
 
-An optional section for the role authors to include contact information, or a website (HTML is not allowed).
+This role was created {{ date }} by {{ author_info }}.
