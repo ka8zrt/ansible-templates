@@ -1,4 +1,4 @@
-#SPDX-License-Identifier: {{ license }}
+# SPDX-License-Identifier: {{ license }}
 ---
 galaxy_info:
   author: {{ author }}
@@ -8,7 +8,7 @@ galaxy_info:
 
   license: {{ license }}
 
-  min_ansible_version: {{ min_ansible_version }}
+  min_ansible_version: "{{ min_ansible_version }}"
 
   # If this a Container Enabled role, provide the minimum Ansible Container version.
   # min_ansible_container_version:
@@ -27,3 +27,11 @@ dependencies: []
 {% for dependency in dependencies %}
   #- {{ dependency }}
 {%- endfor %}
+
+# Local Variables:
+# mode: yaml
+# yaml-indent-offset: 2
+# indent-tabs-mode: nil
+# truncate-lines: t
+# eval: (add-hook 'before-save-hook #'delete-trailing-whitespace nil t)
+# End:
