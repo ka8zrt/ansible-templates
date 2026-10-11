@@ -1,4 +1,4 @@
-#SPDX-License-Identifier: MIT-0
+# SPDX-License-Identifier: {{ license }}
 ### REQUIRED
 {% for option in required_config %}
 {{ option.description | comment_ify }}
@@ -15,3 +15,11 @@
 {{ {option.key: option.value} | to_nice_yaml }}
 {% endif %}
 {% endfor %}
+
+# Local Variables:
+# mode: yaml
+# yaml-indent-offset: 2
+# indent-tabs-mode: nil
+# truncate-lines: t
+# eval: (add-hook 'before-save-hook #'delete-trailing-whitespace nil t)
+# End:

@@ -1,8 +1,6 @@
-#SPDX-License-Identifier: MIT-0
+# SPDX-License-Identifier: {{ license }}
 ---
-# Collections must specify a minimum required ansible version to upload
-# to galaxy
-# requires_ansible: '>=2.9.10'
+requires_ansible: '>= {{min_ansible_version }}'
 
 # Content that Ansible needs to load from another location or that has
 # been deprecated/removed
@@ -51,3 +49,13 @@
 #   group_name:
 #     - module1
 #     - module2
+
+# Local Variables:
+# mode: markdown
+# indent-tabs-mode: nil
+# markdown-list-indent-width: 4
+# tab-width: 4
+# fill-column: 80
+# truncate-lines: t
+# eval: (add-hook 'before-save-hook #'delete-trailing-whitespace nil t)
+# End:
